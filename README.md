@@ -33,7 +33,7 @@ City population and the distance from the cardholder's home to the merchant show
 
 ## Models
 
-I split the data by time, so the models were always scored on transactions that happened after the ones they learned from. I compared them using average precision (the area under the precision-recall curve). This is because the fraud rate is rate and a model that never flags anything would be over 99% accurate. The precision-recall curve shows the trade off between recall and precision.
+I split the data by time, so the models were always scored on transactions that happened after the ones they learned from. I compared them using average precision (the area under the precision-recall curve). This is because the fraud rate is rare and a model that never flags anything would be over 99% accurate. The precision-recall curve shows the trade off between recall and precision.
 
 | Model | Average precision (validation) |
 |---|---|
